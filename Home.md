@@ -1,6 +1,6 @@
 UNITY Versionen zu nutzen: 2019.1.2f1 oder 2018.3.14f1
 
-_task (contributor)_
+_task (Collaborator)_
 
 ## Required
 * [x] VR Einbinden (FlammAlpha)
